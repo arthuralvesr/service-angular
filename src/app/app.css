@@ -1,0 +1,19 @@
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand i {
+  margin-right: 0.5rem;
+  color: #667eea;
+}
+
+main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}

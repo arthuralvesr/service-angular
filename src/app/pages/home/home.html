@@ -1,0 +1,32 @@
+<div class="card" style="width: 400px;">
+  <div class="card-body">
+    <h5 class="card-title">Buscar Jogador</h5>
+    
+    <p class="descricao">
+      Digite o nome de um jogador de futebol para obter informações sobre ele.
+    </p>
+
+    <app-busca 
+      (pesquisar)="buscarJogador($event)">
+    </app-busca>
+
+    @if (jogador() && jogador().length > 0) {
+      @for (player of jogador(); track player.idPlayer) {
+        <div class="jogador-item">
+          <div class="nome">{{ player.strPlayer }}</div>
+          <div class="info">
+            <span class="label">Posição:</span> {{ player.strPosition || '-' }}
+          </div>
+          <div class="info">
+            <span class="label">Equipe:</span> {{ player.strTeam || '-' }}
+          </div>
+          <div class="info">
+            <span class="label">País:</span> {{ player.strNationality || '-' }}
+          </div>
+        </div>
+      }
+    } @else if (jogador() !== null && jogador().length === 0) {
+      <div class="alert-empty">Nenhum jogador encontrado</div>
+    }
+  </div>
+</div>

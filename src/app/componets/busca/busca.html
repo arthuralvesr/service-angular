@@ -1,0 +1,17 @@
+<div class="search-container">
+  <div class="input-group">
+    <input 
+      type="text" 
+      class="form-control"
+      [(ngModel)]="nomeJogador"
+      placeholder="Nome do jogador"
+      (keyup.enter)="buscar()"
+    />
+    <button 
+      class="btn" 
+      type="button"
+      (click)="buscar()">
+      Buscar
+    </button>
+  </div>
+</div>
